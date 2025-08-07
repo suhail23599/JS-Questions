@@ -1,0 +1,7 @@
+
+-while returning it should not have line break.
+-Number.MIN_VALUE is smallest number in js
+-number.MAX_VALUE is largest
+
+-in js , there is MAX_SAFE_INTEGER, and if you go beyond that , it will add zeros after that.
+eg: console.log(5555_5555_5555_5555890), it will print zero after 16 digits.

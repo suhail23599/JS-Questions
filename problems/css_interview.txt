@@ -1,0 +1,14 @@
+what is box model?
+-it represent content, padding , margin, border
+
+what is box-sizing?
+-by default it is content-box, i.e. total width = width + padding + margin
+when you give box-sizing: border-box, content shrinks and width/ height = padding , border and margin
+
+what is specificity?
+-
+
+what is diff b/w position static, relative, absolute and fixed?
+-static is by default
+-fixed refers to page
+

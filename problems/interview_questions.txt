@@ -1,0 +1,13 @@
+
+Difference between let and var?
+
+-let cannot be redeclared, it is block scoped, introduced in ES6, partially hoisted.
+-var can be redeclared, it has function scope, completely hoisted.
+
+What is Prototype inheritence?
+-every object has a prototype object , on which you can define data and methods
+-so if an object does not find a property in it, it checks in the parent object, so basically it will check in
+prototype object.
+
+Why Array.sort() does not work as expected?
+-because it will sort as strings.
